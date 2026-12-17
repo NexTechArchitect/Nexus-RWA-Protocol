@@ -129,7 +129,7 @@ The architecture was deliberately designed with separation so that new asset typ
 
 
 ## Local Setup
-
+ 
 ```bash
 git clone https://github.com/NexTechArchitect/Nexus-RWA-Protocol.git
 cd Nexus-RWA-Protocol
